@@ -1,0 +1,28 @@
+{
+    "compilerOptions": {
+        "target": "es5", // Specify ECMAScript target version
+        "lib": [
+            "dom",
+            "dom.iterable",
+            "esnext"
+        ], // Specify library files to be included
+        "allowJs": true, // Allow JavaScript files to be compiled
+        "skipLibCheck": true, // Skip type checking of declaration files
+        "esModuleInterop": true, // Enables compatibility between CommonJS and ES Modules
+        "allowSyntheticDefaultImports": true, // Allow default imports from modules with no default export
+        "strict": true, // Enable all strict type-checking options
+        "forceConsistentCasingInFileNames": true, // Disallow inconsistently-cased references to the same file
+        "noFallthroughCasesInSwitch": true, // Report errors for fallthrough cases in switch statements
+        "module": "esnext", // Specify module code generation
+        "moduleResolution": "node", // Specify module resolution strategy
+        "resolveJsonModule": true, // Include modules imported with '.json' extension
+        "isolatedModules": true, // Ensure TypeScript files are transpiled as isolated modules
+        "jsx": "react-jsx" // Specify JSX code generation: 'react' or 'react-jsx'
+    },
+    "include": [
+        "src"
+    ], // Specify directories to include in the compilation
+    "exclude": [
+        "node_modules"
+    ] // Specify directories to exclude from the compilation
+}
